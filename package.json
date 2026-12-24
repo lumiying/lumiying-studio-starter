@@ -1,0 +1,19 @@
+{
+  "name": "lumiying-studio-starter",
+  "version": "1.0.0",
+  "description": "Self-hosted AI image and video studio starter powered by the LumiYing REST API v1 (zero runtime dependencies, ready for Dokploy, Railway, Zeabur, and Docker).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://lumiying.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lumiying/lumiying-studio-starter"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test server.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
